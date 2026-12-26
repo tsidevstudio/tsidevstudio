@@ -12,6 +12,8 @@ Independent Android developer building privacy-conscious, local-first apps with 
 
 Xsilent is a privacy-first Android vault for photos, videos, PDFs and private files.
 
+**Current version: 2.5.0 (25).** An optional offline Recovery Code can reset the Master PIN in Free and Lifetime if set up beforehand. Eligible Lifetime users can also reset the Master PIN using fingerprint authentication if configured beforehand.
+
 **Designed around local control:**
 
 - No required account
